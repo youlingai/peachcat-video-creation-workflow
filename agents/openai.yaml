@@ -1,0 +1,4 @@
+interface:
+  display_name: "PeachCat Video Workflow"
+  short_description: "Create scripts storyboards assets and prompts for AI videos"
+  default_prompt: "Use $peachcat-video-creation-workflow to turn this video idea into a review-ready AI video production package."
